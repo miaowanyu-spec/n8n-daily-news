@@ -16,10 +16,11 @@ flowchart LR
     class A,B,C,D,E,F,G green;
 ```
 # 技术栈
-技术	用途
-n8n	工作流编排
-JavaScript	数据处理
-RSS / REST API	新闻获取
-LLM	新闻总结与分析
-Webhook	消息推送
-Docker	服务部署
+| 技术 | 用途 |
+| :--- | :--- |
+| n8n | 工作流编排 |
+| JavaScript | 数据处理 |
+| RSS / REST API | 新闻获取 |
+| LLM | 新闻总结与分析 |
+| Webhook | 消息推送 |
+| Docker | 服务部署 |

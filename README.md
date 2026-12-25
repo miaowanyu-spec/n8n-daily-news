@@ -1,4 +1,4 @@
-<img width="2758" height="152" alt="image" src="https://github.com/user-attachments/assets/3d7cfe65-4fb8-4b17-87d1-0a6fd75dd39e" /># n8n-daily-news
+# n8n-daily-news
 你可以根据自己关注的方向来获得每日新闻，并且根据你的日程安排来规划每日学习安排推荐以及实战项目
 # 📰 Daily News Agent
 基于 n8n 和deepseek大语言模型构建的自动化新闻采集、分析与推送系统。
@@ -15,3 +15,11 @@ flowchart LR
     classDef green fill:#DCFCE7,stroke:#BBE5CD,color:#166534,stroke-width:1px;
     class A,B,C,D,E,F,G green;
 ```
+# 技术栈
+技术	用途
+n8n	工作流编排
+JavaScript	数据处理
+RSS / REST API	新闻获取
+LLM	新闻总结与分析
+Webhook	消息推送
+Docker	服务部署

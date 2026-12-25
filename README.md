@@ -24,3 +24,12 @@ flowchart LR
 | LLM | 新闻总结与分析 |
 | Webhook | 消息推送 |
 | Docker | 服务部署 |
+
+## 🚀 使用方法
+
+1. 下载 daily_news.json 文件。
+2. 打开 n8n，新建工作流。
+3. 点击右上角的三个点，选择导入 JSON 文件。
+4. 配置个人大模型 API Key。
+5. 配置飞书机器人 Webhook 地址。
+6. 设置定时任务并启用工作流。

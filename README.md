@@ -33,3 +33,7 @@ flowchart LR
 4. 配置个人大模型 API Key。
 5. 配置飞书机器人 Webhook 地址。
 6. 设置定时任务并启用工作流。
+
+# 结果展示
+<img width="861" height="1241" alt="image" src="https://github.com/user-attachments/assets/e44bb3b2-384a-4451-94c9-24a3e629a33e" />
+
